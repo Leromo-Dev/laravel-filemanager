@@ -224,7 +224,7 @@ Pull requests are more than welcome. You must follow the PSR coding standards.
 
 ## Security
 
-If you discover any security related issues, please email info@leromo.dev instead of using the issue tracker.
+If you discover any security related issues, please email leromo.dev@gmail.com instead of using the issue tracker.
 
 ## License
 
